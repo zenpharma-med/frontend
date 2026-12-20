@@ -158,7 +158,6 @@ jobs:
         with:
           role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/pharma-dev-github-actions-role
           aws-region: ${{ env.AWS_REGION }}
-          role-skip-session-tagging: true
 
       - name: Login to Amazon ECR
         id: login-ecr
